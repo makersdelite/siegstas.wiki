@@ -3,7 +3,7 @@ Points Of Interest. Collected.
 
 [AngularJs (ext.)](https://en.wikipedia.org/wiki/AngularJS)
 ***
-[ASP.NET Core (ext.)](xxx)
+[ASP.NET Core (ext.)](https://en.wikipedia.org/wiki/ASP.NET_Core)
 ***
 [CD  (ext.)](https://en.wikipedia.org/wiki/Continuous_delivery)
 ***
@@ -15,7 +15,7 @@ Points Of Interest. Collected.
 ***
 [React (ext.)](https://en.wikipedia.org/wiki/React)
 ***
-[SPA (ext.)](xxx)
+[SPA (ext.)](https://en.wikipedia.org/wiki/Single-page_application)
 ***
 [Vue.js  (ext.)](https://en.wikipedia.org/wiki/Vue.js)
 ***
