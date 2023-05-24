@@ -3,6 +3,8 @@ Points Of Interest. Collected.
 
 [AngularJs (ext.)](https://en.wikipedia.org/wiki/AngularJS)
 ***
+[ASP.NET Core (ext.)](xxx)
+***
 [CD  (ext.)](https://en.wikipedia.org/wiki/Continuous_delivery)
 ***
 [CI  (ext.)](https://en.wikipedia.org/wiki/Continuous_integration)
@@ -11,5 +13,13 @@ Points Of Interest. Collected.
 ***
 [.NET Core  (ext.)](https://learn.microsoft.com/en-us/dotnet/core/introduction)
 ***
+[React (ext.)](xxx)
+***
+[SPA (ext.)](xxx)
+***
 [Vue.js  (ext.)](https://en.wikipedia.org/wiki/Vue.js)
 ***
+[WPF (ext.)](xxx)
+***
+
+Material:
