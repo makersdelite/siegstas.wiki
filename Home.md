@@ -26,6 +26,8 @@ POINTS OF INTEREST.
 ***
 [WebView2 (ext.)](https://learn.microsoft.com/en-us/microsoft-edge/webview2/)
 ***
+[Windows Forms (ext.)](https://en.wikipedia.org/wiki/Windows_Forms)
+***
 [WPF (ext.)](https://en.wikipedia.org/wiki/Windows_Presentation_Foundation)
 ***
 
