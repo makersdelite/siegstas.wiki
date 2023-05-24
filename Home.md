@@ -13,7 +13,7 @@ Points Of Interest. Collected.
 ***
 [.NET Core  (ext.)](https://learn.microsoft.com/en-us/dotnet/core/introduction)
 ***
-[React (ext.)](xxx)
+[React (ext.)](https://en.wikipedia.org/wiki/React)
 ***
 [SPA (ext.)](xxx)
 ***
