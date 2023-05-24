@@ -1,12 +1,12 @@
 Points Of Interest. Collected.
 
-[AngularJs](https://en.wikipedia.org/wiki/AngularJS)
+[AngularJs (ext.)](https://en.wikipedia.org/wiki/AngularJS)
 ***
-[CD](https://en.wikipedia.org/wiki/Continuous_delivery)
+[CD  (ext.)](https://en.wikipedia.org/wiki/Continuous_delivery)
 ***
-[CI](https://en.wikipedia.org/wiki/Continuous_integration)
+[CI  (ext.)](https://en.wikipedia.org/wiki/Continuous_integration)
 ***
-[.NET Core](https://learn.microsoft.com/en-us/dotnet/core/introduction)
+[.NET Core  (ext.)](https://learn.microsoft.com/en-us/dotnet/core/introduction)
 ***
-[Vue.js](https://en.wikipedia.org/wiki/Vue.js)
+[Vue.js  (ext.)](https://en.wikipedia.org/wiki/Vue.js)
 ***
