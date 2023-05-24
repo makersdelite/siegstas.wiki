@@ -16,6 +16,8 @@ POINTS OF INTEREST.
 ***
 [microservices (ext.)](https://en.wikipedia.org/wiki/Microservices)
 ***
+[MVVM (ext.)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel)
+***
 [.NET Core  (ext.)](https://learn.microsoft.com/en-us/dotnet/core/introduction)
 ***
 [React (ext.)](https://en.wikipedia.org/wiki/React)
