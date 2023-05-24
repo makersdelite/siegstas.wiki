@@ -1,0 +1,1 @@
+ext. = external link / url - all brand names are the property of the respective brand owners
