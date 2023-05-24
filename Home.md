@@ -4,8 +4,6 @@ POINTS OF INTEREST.
 
 [Agile Software Development (ext.)](https://en.wikipedia.org/wiki/Agile_software_development)
 ***
-https://en.wikipedia.org/wiki/Agile_software_development
-
 [AngularJs (ext.)](https://en.wikipedia.org/wiki/AngularJS)
 ***
 [ASP.NET Core (ext.)](https://en.wikipedia.org/wiki/ASP.NET_Core)
