@@ -4,7 +4,7 @@
 ENTRY POINTS.
 ***
 **Large Code Base**
-***
+
 **MSDN**
 * [Structure Your Modeling Solution](https://learn.microsoft.com/en-us/visualstudio/modeling/structure-your-modeling-solution?view=vs-2022)
 
