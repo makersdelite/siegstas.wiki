@@ -26,7 +26,7 @@ POINTS OF INTEREST.
 ***
 [Vue.js  (ext.)](https://en.wikipedia.org/wiki/Vue.js)
 ***
-[WebView2 (ext.)](https://learn.microsoft.com/en-us/microsoft-edge/webview2/)
+[WebView2](https://github.com/makersdelite/siegstas/wiki/WebView2)
 ***
 [Windows Forms (ext.)](https://en.wikipedia.org/wiki/Windows_Forms)
 ***
