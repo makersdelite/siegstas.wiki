@@ -28,7 +28,7 @@ POINTS OF INTEREST.
 ***
 [WebView2](https://github.com/makersdelite/siegstas/wiki/WebView2)
 ***
-[Windows Forms (ext.)](https://en.wikipedia.org/wiki/Windows_Forms)
+[Windows Forms](https://github.com/makersdelite/siegstas/wiki/Windows-Forms)
 ***
 [WPF (ext.)](https://en.wikipedia.org/wiki/Windows_Presentation_Foundation)
 ***
