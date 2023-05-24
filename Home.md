@@ -1,4 +1,5 @@
-Points Of Interest. Collected.
+Points Of Interest. Collected. 
+(ext. = external link/url)
 
 [AngularJs (ext.)](https://en.wikipedia.org/wiki/AngularJS)
 ***
