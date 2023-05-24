@@ -19,7 +19,7 @@ Points Of Interest. Collected.
 ***
 [Vue.js  (ext.)](https://en.wikipedia.org/wiki/Vue.js)
 ***
-[WPF (ext.)](xxx)
+[WPF (ext.)](https://en.wikipedia.org/wiki/Windows_Presentation_Foundation)
 ***
 
 Material:
