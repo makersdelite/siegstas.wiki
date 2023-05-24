@@ -7,7 +7,7 @@ Points Of Interest. Collected.
 ***
 [CI  (ext.)](https://en.wikipedia.org/wiki/Continuous_integration)
 ***
-[microservices](https://en.wikipedia.org/wiki/Microservices
+[microservices](https://en.wikipedia.org/wiki/Microservices]
 ***
 [.NET Core  (ext.)](https://learn.microsoft.com/en-us/dotnet/core/introduction)
 ***
