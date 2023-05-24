@@ -19,6 +19,8 @@ Points Of Interest. Collected.
 ***
 [Vue.js  (ext.)](https://en.wikipedia.org/wiki/Vue.js)
 ***
+[WebView2] (ext.)](https://learn.microsoft.com/en-us/microsoft-edge/webview2/)
+***
 [WPF (ext.)](https://en.wikipedia.org/wiki/Windows_Presentation_Foundation)
 ***
 
