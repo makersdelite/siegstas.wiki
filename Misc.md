@@ -6,7 +6,7 @@ ENTRY POINTS.
 **MSDN**
 * [Structure Your Modeling Solution](https://learn.microsoft.com/en-us/visualstudio/modeling/structure-your-modeling-solution?view=vs-2022)
 
-**YOUTUBE**
+**Youtube**
 * [Use Solution Filters to handle large code bases in Visual Studio (ext.)](https://www.youtube.com/watch?v=hKbL0yQW7RI)
 
 **StackExchange**
