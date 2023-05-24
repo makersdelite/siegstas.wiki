@@ -26,6 +26,8 @@ POINTS OF INTEREST.
 ***
 [SPA (ext.)](https://en.wikipedia.org/wiki/Single-page_application)
 ***
+[Visual Studio](https://github.com/makersdelite/siegstas/wiki/Visual-Studio)
+***
 [Vue.js  (ext.)](https://en.wikipedia.org/wiki/Vue.js)
 ***
 [WebView2](https://github.com/makersdelite/siegstas/wiki/WebView2)
