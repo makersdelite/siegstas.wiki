@@ -16,6 +16,8 @@ POINTS OF INTEREST.
 ***
 [microservices (ext.)](https://en.wikipedia.org/wiki/Microservices)
 ***
+[Misc](https://github.com/makersdelite/siegstas/wiki/Misc)
+***
 [MVVM](https://github.com/makersdelite/siegstas/wiki/MVVM)
 ***
 [.NET Core  (ext.)](https://learn.microsoft.com/en-us/dotnet/core/introduction)
