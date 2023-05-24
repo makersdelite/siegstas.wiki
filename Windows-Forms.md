@@ -9,7 +9,7 @@ ENTRY POINTS.
 
 
 ### GitHub
-*[abravodev/winforms-mvvm](https://github.com/abravodev/winforms-mvvm)
+* [abravodev/winforms-mvvm](https://github.com/abravodev/winforms-mvvm)
 
 ### CodeProject
 * [Sample MVVM with Windows Forms (ext.)](https://www.codeproject.com/Articles/364485/MVVM-Model-View-ViewModel-Patte)
