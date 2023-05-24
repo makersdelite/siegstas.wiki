@@ -9,7 +9,7 @@ ENTRY POINTS.
 ***
 
 **MSDN**
-*[Using Command Binding in Windows Forms apps to go Cross-Platform](https://devblogs.microsoft.com/dotnet/winforms-cross-platform-dotnet-maui-command-binding/)
+* [Using Command Binding in Windows Forms apps to go Cross-Platform](https://devblogs.microsoft.com/dotnet/winforms-cross-platform-dotnet-maui-command-binding/)
 
 **GitHub**
 * [abravodev/winforms-mvvm](https://github.com/abravodev/winforms-mvvm)
