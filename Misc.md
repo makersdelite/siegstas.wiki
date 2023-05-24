@@ -3,6 +3,9 @@
 
 ENTRY POINTS.
 
+**YOUTUBE**
+* [Use Solution Filters to handle large code bases in Visual Studio](https://www.youtube.com/watch?v=hKbL0yQW7RI)
+
 **StackExchange**
 
 * [I've inherited 200K lines of spaghetti code -- what now? (ext.)](https://softwareengineering.stackexchange.com/questions/155488/ive-inherited-200k-lines-of-spaghetti-code-what-now)
