@@ -31,6 +31,8 @@ POINTS OF INTEREST.
 ***
 [SPA (ext.)](https://en.wikipedia.org/wiki/Single-page_application)
 ***
+[SRE (ext.)](https://en.wikipedia.org/wiki/Site_reliability_engineering)
+***
 [Visual Studio](https://github.com/makersdelite/siegstas/wiki/Visual-Studio)
 ***
 [Vue.js  (ext.)](https://en.wikipedia.org/wiki/Vue.js)
