@@ -9,6 +9,8 @@ POINTS OF INTEREST.
 ***
 [AngularJs (ext.)](https://en.wikipedia.org/wiki/AngularJS)
 ***
+[Architectural Pattern  (ext.)](https://en.wikipedia.org/wiki/Architectural_pattern)
+***
 [ASP.NET Core (ext.)](https://en.wikipedia.org/wiki/ASP.NET_Core)
 ***
 [CD  (ext.)](https://en.wikipedia.org/wiki/Continuous_delivery)
