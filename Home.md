@@ -15,6 +15,8 @@ POINTS OF INTEREST.
 ***
 [CI  (ext.)](https://en.wikipedia.org/wiki/Continuous_integration)
 ***
+[DevOps (ext.](https://en.wikipedia.org/wiki/DevOps)
+***
 [Docker (ext.)](https://en.wikipedia.org/wiki/Docker_(software))
 ***
 [microservices (ext.)](https://en.wikipedia.org/wiki/Microservices)
